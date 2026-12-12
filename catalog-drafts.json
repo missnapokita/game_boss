@@ -1,0 +1,581 @@
+{
+  "schema_version": 1,
+  "games": [
+    {
+      "id": "rushfuture",
+      "title": "Bomb Rush Cyberfunk",
+      "package": "com.dallas.rushfuture",
+      "version": "0.1.0-beta.4",
+      "category": "Android Ports",
+      "architecture": "arm64",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "7z",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": true,
+        "extract_folder": "Bomb Rush Cyberfunk",
+        "setup_type": "folder_picker",
+        "target_path": "Download/Game Boss/Bomb Rush Cyberfunk"
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "the-amazing-spider-man-pc-port",
+      "title": "The Amazing Spider-Man (PC Port)",
+      "package": "",
+      "version": "0.0.12 beta",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "unknown",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "crysis-2-maximum-edition",
+      "title": "Crysis 2 – Maximum Edition",
+      "package": "",
+      "version": "1.0.22",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "7z",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "burnout-paradise-remastered",
+      "title": "Burnout Paradise Remastered",
+      "package": "",
+      "version": "2.0.1",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "zip",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "fight-night-champion",
+      "title": "Fight Night Champion",
+      "package": "",
+      "version": "1.2.0",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "unknown",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "gothic-ii-complete-classic",
+      "title": "Gothic II Complete Classic",
+      "package": "",
+      "version": "1.0.3",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "unknown",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "gothic-classic",
+      "title": "Gothic Classic",
+      "package": "",
+      "version": "1.3.6",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "unknown",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "no-i-m-not-a-human",
+      "title": "No, I'm not a Human",
+      "package": "",
+      "version": "1.7.1-gles",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "unknown",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "gang-beasts",
+      "title": "Gang Beasts",
+      "package": "",
+      "version": "1.2.9",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "unknown",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "midnight-club-3-dub-edition-remix",
+      "title": "Midnight Club 3: DUB Edition Remix",
+      "package": "",
+      "version": "0.2.0",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "unknown",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "far-cry-3",
+      "title": "Far Cry 3",
+      "package": "",
+      "version": "0.3.8",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "unknown",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "assassin-s-creed-iv-black-flag",
+      "title": "Assassin’s Creed IV: Black Flag",
+      "package": "",
+      "version": "0.8.13",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "unknown",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "call-of-duty-black-ops-3",
+      "title": "Call of Duty: Black Ops 3",
+      "package": "",
+      "version": "0.1.3",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "unknown",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "dark-souls-remastered",
+      "title": "Dark Souls: Remastered",
+      "package": "",
+      "version": "1.0.3",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "unknown",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "no-man-s-sky",
+      "title": "No Man's Sky",
+      "package": "",
+      "version": "7.10.4",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "unknown",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "resident-evil-6",
+      "title": "Resident Evil 6",
+      "package": "",
+      "version": "0.1.14",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "unknown",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "resident-evil-5",
+      "title": "Resident Evil 5",
+      "package": "",
+      "version": "1.0.0",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "unknown",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    },
+    {
+      "id": "deadpool",
+      "title": "Deadpool",
+      "package": "",
+      "version": "0.4 beta",
+      "category": "Android Ports",
+      "architecture": "",
+      "icon": "",
+      "banner": "",
+      "description": "",
+      "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
+      "download": {
+        "apk": {
+          "url": "",
+          "sha256": ""
+        },
+        "data": {
+          "url": "",
+          "type": "unknown",
+          "sha256": ""
+        }
+      },
+      "installation": {
+        "virtual": true,
+        "auto_extract": false,
+        "extract_folder": "",
+        "setup_type": "unknown",
+        "target_path": ""
+      },
+      "authorized": false,
+      "status": "draft"
+    }
+  ]
+}
