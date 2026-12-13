@@ -31,11 +31,11 @@
       "metadata_url": "https://rawg.io/games/bomb-rush-cyberfunk",
       "download": {
         "apk": {
-          "url": "https://staging.svgrepo.com/svg/456263/wireless-mouse",
+          "url": "https://dl.apkvision.org/bomb-rush-cyberfunk/RushFuture-v0.1.0-beta.4-full-apkvision.apk",
           "sha256": ""
         },
         "data": {
-          "url": "https://staging.svgrepo.com/svg/456263/wireless-mouse",
+          "url": "https://dl.apkvision.net/bomb-rush-cyberfunk/Bomb-Rush-Cyberfunk-apkvision.7z",
           "type": "7z",
           "sha256": ""
         }
@@ -48,37 +48,45 @@
         "target_path": "Download/Game Boss/Bomb Rush Cyberfunk"
       },
       "authorized": true,
-      "status": "published"
+      "status": "published",
+      "hold": false
     },
     {
       "id": "the-amazing-spider-man-pc-port",
-      "title": "The Amazing Spider-Man (PC Port)",
+      "title": "The Amazing Spider-Man",
       "package": "",
       "version": "0.0.12 beta",
       "category": "Android Ports",
       "architecture": "",
-      "icon": "",
-      "banner": "",
-      "poster": "",
-      "genre": "",
-      "featured": false,
-      "download_size": "",
-      "screenshots": [],
+      "icon": "https://media.rawg.io/media/games/f35/f351524037fe40b677c570acbe218d05.jpg",
+      "banner": "https://media.rawg.io/media/games/f35/f351524037fe40b677c570acbe218d05.jpg",
+      "poster": "https://media.rawg.io/media/games/f35/f351524037fe40b677c570acbe218d05.jpg",
+      "genre": "Action, Adventure",
+      "featured": true,
+      "download_size": "7.3 Gb",
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/71f/71f6da8a953d197d5034a4936a7cd304.jpg",
+        "https://media.rawg.io/media/screenshots/667/667093154af2197a4b2db63860d1240b.jpg",
+        "https://media.rawg.io/media/screenshots/50e/50e11c6d7ad6eb85de2f5852c32e4e60.jpg",
+        "https://media.rawg.io/media/screenshots/aef/aef90fa57375e6b485a571031eb1b46c.jpg",
+        "https://media.rawg.io/media/screenshots/8b2/8b2821b55fbdb34f5ba8e7c3c2d8fbe3.jpg",
+        "https://media.rawg.io/media/screenshots/6e0/6e0b86a77fc15a90e1cd7b1f709deac1.jpg"
+      ],
       "requirements": "",
       "installation_guide": "",
-      "description": "",
+      "description": "Optimized for the 4-inch Retina display on iPhone 5!\nTHE OFFICIAL GAME FROM THE 2012 MOVIE \"THE AMAZING SPIDER-MAN\"\nGet ready for intense web-slinging action with the Amazing Spider-Man! Join Spidey in the official game app of this highly anticipated 2012 blockbuster! Play through the movie storyline as Spider-Man faces off against the Lizard and rampaging gangs. Web-sling and crawl your way through an open, fully 3D New York while using your amazing skills to save the city.\nTHE OFFICIAL GAME OF 2012’s HIGHLY AWAITED SUPERHERO BLOCKBUSTER\n• Fight the Lizard and his minions to put a stop to his dark schemes.\n• Play the Amazing Spider-Man through more than 25 immersive missions inspired by the upcoming movie's storyline.\n• Climb, jump and web-sling from building to building for an aerial thrill like never before!\nFREE NEW YORK CITY\n• Explore the city through its five distinctive districts (Central Park, Business, Downtown, Pier and Residential)\n• An exciting and enjoyable fighting system with melee, ranged, combo attacks and much more\n• A wide selection of upgrades to customize your style, attacks and skills\nA HIGH PRODUCTION-VALUE GAME\n• Explore an open-world Manhattan, teeming with action. Discover random missions, collectibles and more secrets in the City that Never Sleeps!\n• Fight in a fully 3D New York City with cutting-edge graphics.\n• Advanced shaders and visual effects make Spider-Man more realistic than ever before!\n\n** Confirm that your device is compatible. The Amazing Spider-Man is only compatible with 4th generation iPod touch devices (16/32/64GB) along with iPhone 4, iPad 2, and the New iPad. Before downloading, please check the back of your device to make sure that it meets the system requirements**\n----\nVisit our official site at http://www.gameloft.com\nFollow us on Twitter at http://glft.co/GameloftonTwitter or like us on Facebook at http://facebook.com/Gameloft to get more info about all our upcoming titles.\nCheck out our videos and game trailers on http://www.youtube.com/Gameloft\nDiscover our blog at http://glft.co/Gameloft_Official_Blog for the inside scoop on everything Gameloft.\nCertain apps allow you to purchase virtual items within the app and may contain third party advertisements that may redirect you to a third party site.\nPrivacy Policy : http://www.gameloft.com/privacy-notice/\nTerms of Use : http://www.gameloft.com/conditions/\nEnd User License Agreement : http://www.gameloft.com/eula/\n\nGame metadata: RAWG (rawg.io).",
       "source_note": "Initial catalog candidate; verify port version, requirements and distribution rights before publishing.",
-      "metadata_id": "",
-      "metadata_source": "",
-      "metadata_url": "",
+      "metadata_id": "957",
+      "metadata_source": "RAWG",
+      "metadata_url": "https://rawg.io/games/the-amazing-spider-man",
       "download": {
         "apk": {
-          "url": "",
+          "url": "https://dl.apkvision.org/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-v0.0.12-beta-full-apkvision.apk",
           "sha256": ""
         },
         "data": {
-          "url": "",
-          "type": "unknown",
+          "url": "https://dl.apkvision.net/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-apkvision.7z",
+          "type": "7z",
           "sha256": ""
         }
       },
@@ -89,8 +97,9 @@
         "setup_type": "unknown",
         "target_path": ""
       },
-      "authorized": false,
-      "status": "draft"
+      "authorized": true,
+      "status": "draft",
+      "hold": false
     },
     {
       "id": "crysis-2-maximum-edition",
@@ -132,7 +141,8 @@
         "target_path": ""
       },
       "authorized": false,
-      "status": "draft"
+      "status": "draft",
+      "hold": false
     },
     {
       "id": "burnout-paradise-remastered",
@@ -174,7 +184,8 @@
         "target_path": ""
       },
       "authorized": false,
-      "status": "draft"
+      "status": "draft",
+      "hold": false
     },
     {
       "id": "fight-night-champion",
@@ -216,7 +227,8 @@
         "target_path": ""
       },
       "authorized": false,
-      "status": "draft"
+      "status": "draft",
+      "hold": false
     },
     {
       "id": "gothic-ii-complete-classic",
@@ -258,7 +270,8 @@
         "target_path": ""
       },
       "authorized": false,
-      "status": "draft"
+      "status": "draft",
+      "hold": false
     },
     {
       "id": "gothic-classic",
@@ -300,7 +313,8 @@
         "target_path": ""
       },
       "authorized": false,
-      "status": "draft"
+      "status": "draft",
+      "hold": false
     },
     {
       "id": "no-i-m-not-a-human",
@@ -342,7 +356,8 @@
         "target_path": ""
       },
       "authorized": false,
-      "status": "draft"
+      "status": "draft",
+      "hold": false
     },
     {
       "id": "gang-beasts",
@@ -384,7 +399,8 @@
         "target_path": ""
       },
       "authorized": false,
-      "status": "draft"
+      "status": "draft",
+      "hold": false
     },
     {
       "id": "midnight-club-3-dub-edition-remix",
@@ -426,7 +442,8 @@
         "target_path": ""
       },
       "authorized": false,
-      "status": "draft"
+      "status": "draft",
+      "hold": false
     },
     {
       "id": "far-cry-3",
@@ -468,7 +485,8 @@
         "target_path": ""
       },
       "authorized": false,
-      "status": "draft"
+      "status": "draft",
+      "hold": false
     },
     {
       "id": "assassin-s-creed-iv-black-flag",
@@ -510,7 +528,8 @@
         "target_path": ""
       },
       "authorized": false,
-      "status": "draft"
+      "status": "draft",
+      "hold": false
     },
     {
       "id": "call-of-duty-black-ops-3",
@@ -552,7 +571,8 @@
         "target_path": ""
       },
       "authorized": false,
-      "status": "draft"
+      "status": "draft",
+      "hold": false
     },
     {
       "id": "dark-souls-remastered",
@@ -594,7 +614,8 @@
         "target_path": ""
       },
       "authorized": false,
-      "status": "draft"
+      "status": "draft",
+      "hold": false
     },
     {
       "id": "no-man-s-sky",
@@ -636,7 +657,8 @@
         "target_path": ""
       },
       "authorized": false,
-      "status": "draft"
+      "status": "draft",
+      "hold": false
     },
     {
       "id": "resident-evil-6",
@@ -678,7 +700,8 @@
         "target_path": ""
       },
       "authorized": false,
-      "status": "draft"
+      "status": "draft",
+      "hold": false
     },
     {
       "id": "resident-evil-5",
@@ -720,7 +743,8 @@
         "target_path": ""
       },
       "authorized": false,
-      "status": "draft"
+      "status": "draft",
+      "hold": false
     },
     {
       "id": "deadpool",
@@ -762,7 +786,8 @@
         "target_path": ""
       },
       "authorized": false,
-      "status": "draft"
+      "status": "draft",
+      "hold": false
     }
   ]
 }
